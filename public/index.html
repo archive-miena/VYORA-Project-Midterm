@@ -1,0 +1,387 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>VYORA — Level Up Your Digital Life</title>
+
+  <link rel="stylesheet" href="style.css">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+  <!-- INTRO SCREEN -->
+  <div id="intro">
+    <div class="intro-logo">
+      <span class="logo-symbol">△</span>
+      <span>VYORA</span>
+    </div>
+
+    <div class="intro-line"></div>
+    <p>LEVEL UP YOUR DIGITAL LIFE</p>
+  </div>
+
+  <!-- NAVBAR -->
+  <nav class="navbar">
+    <a href="#" class="brand">
+      <span class="brand-icon">△</span>
+      VYORA
+    </a>
+
+    <div class="nav-links">
+      <a href="#home" class="active">Home</a>
+      <a href="#categories">Categories</a>
+      <a href="#products">Top Up</a>
+      <a href="#promo">Offers</a>
+    </div>
+
+    <div class="nav-right">
+      <button class="search-btn" id="searchToggle">⌕</button>
+      <button class="login-btn" onclick="showLogin()">Login</button>
+    </div>
+  </nav>
+
+  <!-- SEARCH -->
+  <div class="search-container" id="searchContainer">
+    <input
+      type="text"
+      id="searchInput"
+      placeholder="Search games or premium apps..."
+    >
+  </div>
+
+  <!-- HERO -->
+  <main>
+
+    <section class="hero reveal" id="home">
+
+      <div class="hero-content">
+        <span class="eyebrow">
+          ✦ YOUR DIGITAL DESTINATION
+        </span>
+
+        <h1>
+          Level up your
+          <span>digital life.</span>
+        </h1>
+
+        <p class="hero-description">
+          Top up games, unlock premium, and enjoy your
+          favorite digital services in one place.
+        </p>
+
+        <div class="hero-buttons">
+          <a href="#products" class="primary-btn">
+            Explore Store <span>↗</span>
+          </a>
+
+          <a href="#categories" class="secondary-btn">
+            Discover More
+          </a>
+        </div>
+
+        <div class="hero-stats">
+          <div>
+            <h3>16+</h3>
+            <span>Digital Products</span>
+          </div>
+
+          <div>
+            <h3>4</h3>
+            <span>Categories</span>
+          </div>
+
+          <div>
+            <h3>24/7</h3>
+            <span>Digital Access</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-visual">
+
+        <div class="glow"></div>
+
+        <div class="floating-card card-one">
+          <span>🎮</span>
+          <div>
+            <strong>Gaming</strong>
+            <small>Level up now</small>
+          </div>
+        </div>
+
+        <div class="floating-card card-two">
+          <span>♫</span>
+          <div>
+            <strong>Music</strong>
+            <small>Feel the sound</small>
+          </div>
+        </div>
+
+        <div class="floating-card card-three">
+          <span>▶</span>
+          <div>
+            <strong>Streaming</strong>
+            <small>Watch anywhere</small>
+          </div>
+        </div>
+
+        <div class="orb">
+          <div class="orb-inner">V</div>
+        </div>
+
+        <div class="hero-caption">
+          <span class="caption-dot"></span>
+          Everything you love. One destination.
+        </div>
+
+      </div>
+    </section>
+
+    <!-- PROMO -->
+    <section class="promo reveal" id="promo">
+      <div class="promo-text">
+        <span class="eyebrow">LIMITED OFFERS</span>
+        <h2>More value.<br><span>More digital fun.</span></h2>
+        <p>Explore your favorite products at special prices.</p>
+      </div>
+
+      <div class="promo-discount">
+        <span>UP TO</span>
+        <strong>30%</strong>
+        <span>OFF SELECTED ITEMS</span>
+      </div>
+    </section>
+
+    <!-- CATEGORIES -->
+    <section class="section reveal" id="categories">
+
+      <div class="section-heading">
+        <div>
+          <span class="eyebrow">EXPLORE VYORA</span>
+          <h2>Find your <span>favorites.</span></h2>
+        </div>
+      </div>
+
+      <div class="category-grid">
+
+        <button class="category-card" data-category="Game">
+          <span class="category-icon">🎮</span>
+          <div>
+            <h3>Game Top Up</h3>
+            <p>Diamonds, coins & points</p>
+          </div>
+          <span class="category-arrow">↗</span>
+        </button>
+
+        <button class="category-card" data-category="Music">
+          <span class="category-icon">♫</span>
+          <div>
+            <h3>Music</h3>
+            <p>Premium listening</p>
+          </div>
+          <span class="category-arrow">↗</span>
+        </button>
+
+        <button class="category-card" data-category="Streaming">
+          <span class="category-icon">▶</span>
+          <div>
+            <h3>Movies & Streaming</h3>
+            <p>Movies and entertainment</p>
+          </div>
+          <span class="category-arrow">↗</span>
+        </button>
+
+        <button class="category-card" data-category="Apps">
+          <span class="category-icon">✣</span>
+          <div>
+            <h3>Premium Apps</h3>
+            <p>Creative & productivity</p>
+          </div>
+          <span class="category-arrow">↗</span>
+        </button>
+
+      </div>
+    </section>
+
+    <!-- PRODUCTS -->
+    <section class="section reveal" id="products">
+
+      <div class="section-heading">
+        <div>
+          <span class="eyebrow">OUR COLLECTION</span>
+          <h2>Popular <span>products.</span></h2>
+        </div>
+
+        <a href="#products" class="view-all">View all ↗</a>
+      </div>
+
+      <div class="filter-list">
+        <button class="filter-btn active" data-filter="All">All</button>
+        <button class="filter-btn" data-filter="Game">Games</button>
+        <button class="filter-btn" data-filter="Music">Music</button>
+        <button class="filter-btn" data-filter="Streaming">Streaming</button>
+        <button class="filter-btn" data-filter="Apps">Apps</button>
+      </div>
+
+      <div class="product-grid" id="productGrid">
+        <!-- Products loaded from API -->
+      </div>
+
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+      <div class="brand">
+        <span class="brand-icon">△</span>
+        VYORA
+      </div>
+
+      <p>Level up your digital life.</p>
+
+      <span class="footer-copy">
+        © 2026 VYORA Digital Store. All rights reserved.
+      </span>
+    </footer>
+
+  </main>
+
+<!-- PRODUCT DETAIL MODAL -->
+<div class="product-modal" id="productModal">
+
+  <div class="modal-box">
+
+    <button class="modal-close" onclick="closeProductModal()">
+      ✕
+    </button>
+
+    <div class="modal-product-visual">
+      <div class="modal-glow"></div>
+      <span id="modalIcon">💎</span>
+    </div>
+
+    <div class="modal-product-info">
+
+      <span class="eyebrow" id="modalCategory">
+        GAME
+      </span>
+
+      <h2 id="modalName">
+        Product Name
+      </h2>
+
+      <p id="modalDescription">
+        Product description
+      </p>
+
+      <div class="modal-price-row">
+        <strong id="modalPrice">Rp0</strong>
+        <del id="modalOriginalPrice">Rp0</del>
+        <span class="modal-discount" id="modalDiscount">
+          0% OFF
+        </span>
+      </div>
+
+      <div class="modal-benefit">
+        <span>✦</span>
+        Special price available
+      </div>
+
+      <button class="modal-buy-btn" id="modalBuyButton">
+        Continue to Checkout ↗
+      </button>
+
+      <p class="modal-note">
+        Secure digital purchase · VYORA Store
+      </p>
+
+    </div>
+
+  </div>
+
+</div>
+
+<!-- CHECKOUT MODAL -->
+<div class="checkout-modal" id="checkoutModal">
+    <div class="checkout-box">
+
+        <button class="checkout-close" onclick="closeCheckout()">×</button>
+
+        <div class="checkout-header">
+            <span class="eyebrow">VYORA CHECKOUT</span>
+            <h2>Complete Your Order</h2>
+            <p>Isi detail pembelian kamu di bawah ini.</p>
+        </div>
+
+        <div class="checkout-product">
+            <div class="checkout-icon" id="checkoutIcon">🎮</div>
+            <div>
+                <h3 id="checkoutProductName">Product</h3>
+                <p id="checkoutProductCategory">Category</p>
+            </div>
+        </div>
+
+        <form id="checkoutForm">
+
+            <div class="checkout-section">
+                <label>Account Details</label>
+
+                <input
+                    type="text"
+                    id="checkoutUserId"
+                    placeholder="User ID / Email"
+                    required
+                >
+
+                <input
+                    type="text"
+                    id="checkoutZoneId"
+                    placeholder="Zone ID (jika diperlukan)"
+                >
+            </div>
+
+            <div class="checkout-section">
+                <label>Select Package</label>
+
+                <div class="package-grid" id="packageGrid"></div>
+            </div>
+
+            <div class="checkout-section">
+                <label>Payment Method</label>
+
+                <select id="checkoutPayment" required>
+                    <option value="">Choose payment method</option>
+                    <option value="QRIS">QRIS</option>
+                    <option value="DANA">DANA</option>
+                    <option value="GoPay">GoPay</option>
+                    <option value="OVO">OVO</option>
+                    <option value="Bank Transfer">Bank Transfer</option>
+                </select>
+            </div>
+
+            <div class="checkout-total">
+                <span>Total Payment</span>
+                <h2 id="checkoutTotal">Rp0</h2>
+            </div>
+
+            <button type="submit" class="checkout-submit">
+                Create Order →
+            </button>
+
+        </form>
+
+        <p class="checkout-security">
+            ✦ VYORA Secure Digital Checkout
+        </p>
+
+    </div>
+</div>
+  <script src="script.js"></script>
+  
+</body>
+</html>
